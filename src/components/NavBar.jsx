@@ -12,7 +12,7 @@ const NavBar = () => {
           </NavLink>
         </li>
         <li>
-          <NavLink to='/home' style={({ isActive }) => {ß
+          <NavLink to='/home' style={({ isActive }) => {
             return {
               textDecoration: isActive ? "underline" : "none"
             }
